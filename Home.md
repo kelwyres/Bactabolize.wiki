@@ -12,9 +12,9 @@ Once the models are constructed, Bactabolize can be used to predict their associ
 
 ## Functional modules
 
-Bactabolize currently has three main functional modules (`draft_model`, 'fba', 'sgk') as well as a trouble-shooting module (`patch_model`). The `fba` and `sgk` modules can also be applied to models generated via third-party software. 
-
-**Use the navigation menu on the right to find out more about Bactabolize and how to use it.**
+Bactabolize currently has three main functional modules (`draft_model`, `fba`, `sgk`) as well as a trouble-shooting module (`patch_model`). The `fba` and `sgk` modules can also be applied to models generated via third-party software. 
 
 ## Team and acknowledgements 
-Bactabolize was developed by [Stephen Watts](https://twitter.com/stephen_watts), [Ben Vezina](https://research.monash.edu/en/persons/ben-vezina) and [Kelly Wyres](https://research.monash.edu/en/persons/kelly-wyres) and is available for use, reuse and adaptation under a public GNU v3 license. We thank Jane Hawkey, Helena Cooper, Kathryn Holt, Jon Monk and Sylvain Brisse for their important contributions.
+Bactabolize was developed by [Stephen Watts](https://twitter.com/stephen_watts), [Ben Vezina](https://research.monash.edu/en/persons/ben-vezina) and [Kelly Wyres](https://research.monash.edu/en/persons/kelly-wyres). We thank Jane Hawkey, Helena Cooper, Kathryn Holt, Jon Monk and Sylvain Brisse for their important contributions.
+
+**We welcome feedback and suggestions. Please use the github issue tracker.**
