@@ -1,4 +1,4 @@
-<img src="https://github.com/kelwyres/Bactabolize/blob/main/images/Bactabolize_logo.png" width="50%">.     
+<img src="https://github.com/kelwyres/Bactabolize/blob/main/images/Bactabolize_logo.png" width="50%" alt = "Bactabolize logo>.     
 
 A high-throughput genome-scale metabolic reconstruction and growth simulation pipeline.  
 
