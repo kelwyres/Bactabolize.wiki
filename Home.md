@@ -14,7 +14,9 @@ Once the models are constructed, Bactabolize can be used to predict their associ
 
 Bactabolize currently has three main functional modules ([`draft_model`](https://github.com/kelwyres/Bactabolize/wiki/3.-Build-a-model), [`fba`](https://github.com/kelwyres/Bactabolize/wiki/4.-Predict-growth-profiles), [`sgk`](https://github.com/kelwyres/Bactabolize/wiki/6.-Single-gene-knock-outs)) as well as a trouble-shooting module ([`patch_model`](https://github.com/kelwyres/Bactabolize/wiki/6.-Trouble-shooting-models)). The `fba` and `sgk` modules can also be applied to models generated via third-party software.
 
-<img src="https://github.com/kelwyres/Bactabolize/blob/main/images/flowchart_overview_for_wiki-01.png" width="50%">. 
+<p align="center">
+  <img src="https://github.com/kelwyres/Bactabolize/blob/main/images/flowchart_overview_for_wiki-01.png" width="50%" alt="Bactabolize overview"/>
+</p>
 
 ## Team and acknowledgements 
 Bactabolize was developed by [Stephen Watts](https://twitter.com/stephen_watts), [Ben Vezina](https://research.monash.edu/en/persons/ben-vezina) and [Kelly Wyres](https://research.monash.edu/en/persons/kelly-wyres). We thank Jane Hawkey, Helena Cooper, Kathryn Holt, Jon Monk and Sylvain Brisse for their important contributions.
