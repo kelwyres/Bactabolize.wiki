@@ -2,6 +2,7 @@
 
 A high-throughput genome-scale metabolic reconstruction and growth simulation pipeline.  
 
+
 ## How it works
 
 Genome-scale metabolic reconstructions (metabolic 'models') are a representation of all known metabolic reactions that are predicted to occur within an individual cell, plus their associated proteins, genes and metabolites. These models are built via a 'bottom up' approach, leveraging the biomedical literature and public databases to infer the enzymatic profile of a cell based on its genome sequence. I.e. where gene X is known to encode protein Y, which is in turn known to catalyse reaction Z. Once constructed, metabolic models provide a powerful tool to interrogate the cellular biochemistry and predict biological capabilities. See this [great review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4451052/) for more details.
@@ -17,6 +18,15 @@ Bactabolize currently has three main functional modules ([`draft_model`](https:/
 <p align="center">
   <img src="https://github.com/kelwyres/Bactabolize/blob/main/images/flowchart_overview_for_wiki-01.png" width="50%" alt="Bactabolize overview"/>
 </p>
+
+## Citation
+
+If you use Bactabolize, please cite:
+* Vezina B. / Watts S.C. et al. 'Bactabolize: A tool for high-throughput generation of bacterial strain-specific metabolic models'. 
+  <https://doi.org/10.1101/2023.02.26.530115>
+* Ebrahim, A., Lerman, J.A., Palsson, B.O. et al. 'COBRApy: COnstraints-Based Reconstruction and Analysis for Python'. BMC
+  Syst Biol 7, 74 (2013). <https://doi.org/10.1186/1752-0509-7-74>
+
 
 ## Team and acknowledgements 
 Bactabolize was developed by [Stephen Watts](https://twitter.com/stephen_watts), [Ben Vezina](https://research.monash.edu/en/persons/ben-vezina) and [Kelly Wyres](https://research.monash.edu/en/persons/kelly-wyres). We thank Jane Hawkey, Helena Cooper, Kathryn Holt, Jon Monk and Sylvain Brisse for their important contributions.
